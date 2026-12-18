@@ -1,5 +1,7 @@
 # 힐스 캐디
 
+[사용 설명서 · 설치, 거리목, 잠금화면과 문제 해결](GUIDE.md)
+
 우정힐스CC 18홀 오프라인 거리 안내 앱입니다. 갤럭시 S24 울트라용으로 개발한 시험판입니다. Android 13 이상이 필요합니다.
 
 [최신 APK 다운로드](https://github.com/kwon9310-cloud/HillsCaddie/releases/latest/download/HillsCaddie.apk) · [버전별 변경 사항](https://github.com/kwon9310-cloud/HillsCaddie/releases)
